@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this archived record."
+title: "Supplementary Material S1 - Discrete-Event Simulation of Guided and Unguided Bay Search in a Multi-Storey Car Park in Tashkent with an Arduino Proof-of-Concept"
+type: software
+version: "1.0"
+license: MIT
+authors:
+  - family-names: "Rakhmonov"
+    given-names: "Azimjon"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Tursunov"
+    given-names: "Nodir"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Khalilova"
+    given-names: "Gulirano"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Akhmedov"
+    given-names: "Marufjon"
+    affiliation: "Joongbu University"
+keywords:
+  - "smart parking"
+  - "parking guidance"
+  - "discrete-event simulation"
+  - "multi-storey car park"
+  - "IoT"
+  - "Arduino"
+  - "Uzbekistan"

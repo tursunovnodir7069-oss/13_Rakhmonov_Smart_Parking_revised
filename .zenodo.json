@@ -1,0 +1,37 @@
+{
+  "title": "Supplementary Material S1 - Discrete-Event Simulation of Guided and Unguided Bay Search in a Multi-Storey Car Park in Tashkent with an Arduino Proof-of-Concept",
+  "upload_type": "software",
+  "description": "Supplementary material (code and data) of the paper \"Discrete-Event Simulation of Guided and Unguided Bay Search in a Multi-Storey Car Park in Tashkent with an Arduino Proof-of-Concept\", submitted to the International Conference on Applied Innovations in IT (ICAIIT). Python script for the analytical upper bound of the effect of the guided search speed (Sect. 3.5, Table 5) and for the share of the saving that does not depend on ANPR (Sect. 3.4) in the discrete-event simulation study of bay search with and without guidance. See README.txt in the archive for the contents and how to run the scripts (Python 3, numpy, scipy, pandas, statsmodels).",
+  "creators": [
+    {
+      "name": "Rakhmonov, Azimjon",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Tursunov, Nodir",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Khalilova, Gulirano",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Akhmedov, Marufjon",
+      "affiliation": "Joongbu University"
+    }
+  ],
+  "keywords": [
+    "smart parking",
+    "parking guidance",
+    "discrete-event simulation",
+    "multi-storey car park",
+    "IoT",
+    "Arduino",
+    "Uzbekistan"
+  ],
+  "license": "MIT",
+  "notes": "Code (*.py) is released under the MIT License; data files (*.csv, *.json) under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE.",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open"
+}
