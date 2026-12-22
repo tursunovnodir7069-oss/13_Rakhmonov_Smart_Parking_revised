@@ -1,0 +1,7 @@
+search only H=2932 h, vehicles=57088 fuel L 4105, mln UZS 34.1, CO2 t 9.48, time value 117.5
+   fuel NPV mean 1.47 bln [1.03;1.97] min 0.60 payback 8.7 [6;12]
+   fuel+time NPV mean 7.79 bln [6.38;9.31] min 5.07 payback 2.1 [2;3]
+search+gate H=3581 h, vehicles=57088 fuel L 5014, mln UZS 41.7, CO2 t 11.58, time value 143.5
+   fuel NPV mean 1.88 bln [1.34;2.49] min 0.81 payback 7.1 [5;9]
+   fuel+time NPV mean 9.60 bln [7.87;11.45] min 6.27 payback 2.0 [2;2]
+I0 mean 241.9 mln, O&M 2.21 mln/month, operator break-even 6.72 mln/month [5.8;7.8] = 118 UZS per visit

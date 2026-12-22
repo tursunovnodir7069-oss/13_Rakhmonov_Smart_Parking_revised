@@ -24,6 +24,15 @@ Contents and what each file reproduces
                             Sect. 3.4: share of the saving that does not depend on ANPR (82%, about 4,100 L fuel per month)
 Run:  python3 vg_bound_and_scaling.py
 
+Added in version 1.1.0 (round-4 revision)
+  check_des.py         Sects. 2.3, 3.2, 3.5: third (check) implementation of the bay-search simulation with the explicit
+                       arrival profile, and the time-dependent entry-gate queue
+  sensitivity.py       Sect. 3.5: analysis of the deviation from the original implementation; guided-speed row of Table 4
+  economics.py         Sect. 3.4: Monte Carlo appraisal, guidance only and with the gate; break-even income of the operator
+  results_*.txt        their outputs
+Run:  python3 check_des.py ; python3 sensitivity.py ; python3 economics.py   (NumPy only)
+Note: the original implementation and the first re-implementation of the simulation are not part of this archive.
+
 Requirements: Python 3.10 or later and the packages in requirements.txt
 (tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, statsmodels 0.15).
 Section, table and equation numbers refer to the revised version of the paper.

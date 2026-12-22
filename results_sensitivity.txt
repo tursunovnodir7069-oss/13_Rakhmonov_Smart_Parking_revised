@@ -1,0 +1,7 @@
+163 mean 3.29; with original bin means 2.99
+258 mean 5.65; with original bin means 5.00
+ratio check/original by 5%% bin: [1.16, 1.21, 1.14, 1.14, 1.16, 1.16, 1.24, 1.17, 1.12]
+{'snapshot': True} [3.25, 5.64]
+{'vs': 1.55} [2.89, 5.0]
+guided speed 2.0 [0.84, 1.2]
+guided speed 1.35 [1.08, 1.49]
