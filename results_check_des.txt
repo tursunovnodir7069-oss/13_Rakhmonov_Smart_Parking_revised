@@ -1,0 +1,11 @@
+WD daily arrivals 1619.6 max hourly mean 161.87712280964874
+WD conv 64643 mean 3.29 sd 2.44 med 3.08 p95 7.70 peak 4.49 occ17-19.5 0.541
+WD guided 64643 mean 0.58 sd 0.32 med 0.55 p95 1.18 peak 0.71 occ17-19.5 0.546
+WE daily arrivals 2563.6 max hourly mean 256.2226851833704
+WE conv 102518 mean 5.65 sd 4.08 med 5.09 p95 12.41 peak 7.58 occ17-19.5 0.856
+WE guided 102518 mean 0.82 sd 0.47 med 0.80 p95 1.48 peak 1.03 occ17-19.5 0.871
+gate steady state {(163, 25): (0.566, 18.908), (163, 6): (0.136, 0.49), (236, 25): (0.819, 65.808), (236, 6): (0.197, 0.764), (258, 25): (0.896, 124.7), (258, 6): (0.215, 0.855)}
+WD 25 daily mean wait 11.1 s, max 15-min 19.3 s at 18.12 h 17:45-18:45 mean 18.5
+WD 6 daily mean wait 0.3 s, max 15-min 0.5 s at 18.12 h 17:45-18:45 mean 0.5
+WE 25 daily mean wait 41.4 s, max 15-min 111.8 s at 18.38 h 17:45-18:45 mean 105.5
+WE 6 daily mean wait 0.6 s, max 15-min 0.9 s at 18.12 h 17:45-18:45 mean 0.8
