@@ -33,6 +33,11 @@ Added in version 1.1.0 (round-4 revision)
 Run:  python3 check_des.py ; python3 sensitivity.py ; python3 economics.py   (NumPy only)
 Note: the original implementation and the first re-implementation of the simulation are not part of this archive.
 
+Added for round 5
+  round5.py            Sect. 3.2: stationary and time-dependent gate waits at 237 and 258 veh/h, one entry lane;
+                       Sect. 2.5: occupancy range of the fit of Eq. (6); Sect. 3.5: weekend run with 2,517 arrivals per day
+  results_round5.txt   its output.   Run:  python3 round5.py
+
 Requirements: Python 3.10 or later and the packages in requirements.txt
 (tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, statsmodels 0.15).
 Section, table and equation numbers refer to the revised version of the paper.

@@ -1,0 +1,12 @@
+peak 237 veh/h, service 25 s: rho 0.82, stationary 67.4 s, time-dependent max 15 min 68.3 s, daily mean 28.8 s
+peak 237 veh/h, service 6 s: rho 0.20, stationary 0.8 s, time-dependent max 15 min 0.8 s, daily mean 0.5 s
+peak 258 veh/h, service 25 s: rho 0.90, stationary 124.7 s, time-dependent max 15 min 111.8 s, daily mean 41.4 s
+peak 258 veh/h, service 6 s: rho 0.22, stationary 0.9 s, time-dependent max 15 min 0.9 s, daily mean 0.6 s
+one lane 237 25 rho 1.65 unstable
+one lane 237 6 rho 0.39 wait 2.0
+one lane 258 25 rho 1.79 unstable
+one lane 258 6 rho 0.43 wait 2.4
+fit from bin 0 (0%) a 1.20 b 2.02 R2 0.920 share of drivers 1.000
+fit from bin 3 (15%) a 1.27 b 1.95 R2 0.925 share of drivers 0.963
+fit from bin 4 (20%) a 1.28 b 1.94 R2 0.921 share of drivers 0.942
+weekend with 2,517 arrivals/day (lambda_p 253): conv 5.52 guided 0.79
